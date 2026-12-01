@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Resume — Abhinav (August) Srivastava</title>
+    <title>Resume — Abhinav Srivastava</title>
     <style>
         body {
             font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;
@@ -33,6 +33,14 @@
             white-space: nowrap;
         }
         .button:hover { background: #0066cc; color: #fff; text-decoration: none; }
+        h2 { font-size: 15px; text-transform: uppercase; letter-spacing: .06em; border-bottom: 1px solid #ccc; padding-bottom: 2px; margin: 28px 0 10px; }
+        .contact { margin: 4px 0 0; font-size: 15px; }
+        .role { display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; margin-top: 14px; }
+        .role b { font-weight: 600; }
+        .meta { color: #444; font-size: 14px; white-space: nowrap; }
+        ul { margin: 6px 0 0; padding-left: 20px; }
+        li { margin: 3px 0; }
+        p { margin: 4px 0; }
         .frame {
             width: 100%;
             height: calc(100vh - 160px);
@@ -55,11 +63,63 @@
 </head>
 <body>
     <div class="bar">
-        <h1><a href="/">Abhinav (August) Srivastava</a> — Resume</h1>
-        <a class="button" href="/resume.pdf" download="Abhinav Srivastava.pdf">Download PDF</a>
+        <h1><a href="/">Abhinav Srivastava</a></h1>
+        <a class="button" href="/resume.pdf" download="Abhinav Srivastava Resume.pdf">Download PDF</a>
     </div>
-    <object class="frame" data="/resume.pdf" type="application/pdf">
-        <p class="small">Your browser cannot show the PDF inline. <a href="/resume.pdf" download="Abhinav Srivastava.pdf">Download it</a> instead.</p>
-    </object>
+    <p class="contact">San Francisco Bay Area | <a href="mailto:abhinavmirdev@gmail.com">abhinavmirdev@gmail.com</a> | <a href="https://abhinavmir.xyz">abhinavmir.xyz</a> | <a href="https://github.com/abhinavmir">github.com/abhinavmir</a></p>
+
+    <h2>Skills</h2>
+    <p><b>Languages:</b> Python, SQL, TypeScript, Java.</p>
+    <p><b>AI &amp; Evals:</b> Agentic systems, voice agents, golden-set evals, error analysis, human review, MCP tools, LLM gateways, model selection.</p>
+    <p><b>Healthcare:</b> FHIR, HL7 v2, X12, DICOM, Epic and Athena integrations, claims systems, payer workflows, revenue cycle, PHI, HIPAA.</p>
+    <p><b>Infra:</b> PostgreSQL, MySQL, MongoDB, Redis, RabbitMQ, Docker, Kubernetes, AWS, GCP, Playwright, Grafana observability.</p>
+    <p><b>Practices:</b> Technical discovery, PRDs, on-site customer deployments, SOC 2 Type I and Type II, audit logging, mentorship.</p>
+
+    <h2>Experience</h2>
+    <div class="role"><span><b>Founding Engineer</b>, Ambra, San Francisco, CA</span><span class="meta">May 2025 – Nov 2026</span></div>
+    <ul>
+        <li>Owned customer deployments end to end for ambulance billers and their payers: discovery (about 20 hours per customer mapping billing workflows), PRDs, architecture, build, evaluation, production and handoff.</li>
+        <li>Built an agentic denial recovery system (classify, gather evidence, appeal, re-check); recovered about $20K a month per customer.</li>
+        <li>Integrated 6+ customer systems with no clean APIs (SFTP, VPN databases, portal bots) and clearinghouses into one claims model.</li>
+        <li>Checked eligibility (X12 270/271) and claim status over X12 276/277, portal bots, and AI voice calls to payer contact centers.</li>
+        <li>Built the payer voice agent's eval loop: nightly scoring of every call against per-payer golden sets; changes shipped only when golden, negative, and hidden regression sets passed; error analysis on each failure.</li>
+        <li>Used LLMs to sort denial letters into 12 next actions and to match payer names to known payer IDs through an MCP tool; low-confidence cases went to human review.</li>
+        <li>Drove SOC 2 Type I and Type II and HIPAA safeguards (encryption, no PHI in logs, access control); mentored 3 engineers.</li>
+    </ul>
+    <div class="role"><span><b>Software Engineer II</b>, Commure, Mountain View, CA</span><span class="meta">June 2024 – May 2025</span></div>
+    <ul>
+        <li>Developed 15+ Python EHR integrations (including Epic and Athena) for clinical documentation, with reusable integration patterns and APIs with retries and error handling. Led operator-friendly no-touch development, and configurable setups.</li>
+        <li>Collaborated with product, QA, vendors, &amp; customers to translate requirements to technical designs and deliverables.</li>
+        <li>Identified and mitigated 4 potential security leaks, coordinating disclosure and remediation with auditing vendors.</li>
+        <li>Led a wearable for AI clinical documentation, presented to the country's largest hospital chain.</li>
+    </ul>
+
+    <h2>Research</h2>
+    <div class="role"><span><b>A Tiered Access-Control Framework for Securing LLM Voice Agents on FHIR</b></span><span class="meta">HealthSec '26</span></div>
+    <div class="role"><span><b>Every Graph on at Most Ten Vertices Is Representable by Two 2-Uniform Words</b></span><span class="meta">CALDAM '27</span></div>
+    <div class="role"><span><b>Application of Nature-Inspired Swarm Optimization Algorithms in Artificial Neural Networks</b></span><span class="meta"><a href="https://ieeexplore.ieee.org/document/9395806">IEEE ICAIS '21</a></span></div>
+
+    <h2>Academic Service</h2>
+    <p><b>Program Committee:</b> EvoStar 2027, CPAL 2027.</p>
+    <p><b>Reviewer:</b> ACM TIST, JMIR Formative Research, Inderscience IJMMNO, MIE 2027, IEEE ICBCB 2027, SE4All @ ICSE 2027, AAAI-27 workshops (MedWM, GSR-VLM, DAI, EMA, IntelliSym).</p>
+
+    <h2>Projects</h2>
+    <div class="role"><span><b>Formal Verification and Differential Testing of Healthcare Standards</b></span><span class="meta">Under review</span></div>
+    <ul><li>Modeled FHIR in TLA+ and Alloy; differentially tested 6 HL7 v2 parsers and image readers for 15 formats (DICOM, NIfTI, OME-TIFF), finding a segment injection that forges patient IDs and 25 reader bug candidates.</li></ul>
+    <div class="role"><span><b>Accessibility Audit of US Hospital Patient Portal Logins</b></span><span class="meta">Under review</span></div>
+    <ul><li>Ran an automated WCAG 2.2 audit of 288 patient portal login pages across 885 US hospitals; 55.9% had at least one failure.</li></ul>
+    <div class="role"><span><b>Engram: Weight-Space Programming Editor</b></span><span class="meta"><a href="https://github.com/abhinavmir/engram">github.com/abhinavmir/engram</a></span></div>
+    <ul>
+        <li>Built an open-source desktop app that reads and edits open language model weights directly, with no retraining.</li>
+        <li>Used a rank-one weight edit to fix negation errors in scribe note extraction, raising accuracy 22 points on synthetic notes.</li>
+    </ul>
+
+    <h2>Open Source Contributions</h2>
+    <p><b>Languages &amp; Tooling:</b> <a href="https://go-review.googlesource.com/c/go/+/786900">Go</a>, <a href="https://github.com/cython/cython/pull/7897">Cython</a>, <a href="https://github.com/astral-sh/ruff/pull/27711">Ruff</a>, <a href="https://github.com/jqlang/jq/pull/3606">jq</a>, <a href="https://github.com/zed-industries/zed/pull/59863">Zed</a>, <a href="https://github.com/fish-shell/fish-shell/commit/cf8f3066">fish</a>, <a href="https://github.com/ThinkOpenly/sail/pull/27">Sail</a>, <a href="https://github.com/uutils/coreutils/pull/4482">uutils/coreutils</a>, <a href="https://github.com/uutils/findutils/pull/853">uutils/findutils</a></p>
+    <p><b>Databases &amp; Infra:</b> <a href="https://github.com/duckdb/duckdb/pull/24741">DuckDB</a>, <a href="https://github.com/redis-rs/redis-rs/pull/2321">redis-rs</a>, <a href="https://github.com/StackExchange/StackExchange.Redis/pull/3192">StackExchange.Redis</a>, <a href="https://github.com/celery/kombu/pull/2585">Kombu</a>, <a href="https://github.com/paradigmxyz/reth/pull/6399">Reth</a>, <a href="https://github.com/apache/nuttx/pull/19840">Apache NuttX</a>, <a href="https://github.com/zephyrproject-rtos/zephyr/pull/67711">Zephyr</a>, <a href="https://github.com/flatpak/flatpak/pull/6805">Flatpak</a></p>
+
+    <h2>Education</h2>
+    <div class="role"><span><b>Boston University</b> – MS in Computer Science, spl. CyberSecurity</span><span class="meta">2022 – 2024</span></div>
+    <div class="role"><span><b>Vellore Institute of Technology, India</b> – BS in Computer Science</span><span class="meta">2017 – 2021</span></div>
 </body>
 </html>
