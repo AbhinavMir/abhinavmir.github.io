@@ -1,0 +1,1 @@
+import{I as e,v as t,z as n}from"./modules/shiki-BOJYqclF.js";import{nt as r}from"./index-BvJ7xJ_M.js";var i={class:`slidev-layout page-image`},a={__name:`page`,setup(a){let{$slidev:o,$nav:s,$clicksContext:c,$clicks:l,$page:u,$renderContext:d,$frontmatter:f}=r();return(r,a)=>(e(),t(`div`,i,[n(r.$slots,`default`)]))}};export{a as t};
